@@ -12,7 +12,7 @@
     "uptimeYear": "100.00%",
     "time": 979,
     "timeDay": 208,
-    "timeWeek": 400,
+    "timeWeek": 401,
     "timeMonth": 1670,
     "timeYear": 979,
     "dailyMinutesDown": {}
@@ -30,7 +30,7 @@
     "uptimeYear": "100.00%",
     "time": 456,
     "timeDay": 289,
-    "timeWeek": 337,
+    "timeWeek": 313,
     "timeMonth": 376,
     "timeYear": 456,
     "dailyMinutesDown": {}
@@ -40,18 +40,20 @@
     "url": "https://bundlefactory.code57.pl/health",
     "icon": "https://icons.duckduckgo.com/ip3/bundlefactory.code57.pl.ico",
     "slug": "bundle-factory",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 432,
-    "timeDay": 295,
-    "timeWeek": 321,
-    "timeMonth": 376,
-    "timeYear": 432,
-    "dailyMinutesDown": {}
+    "time": 429,
+    "timeDay": 267,
+    "timeWeek": 296,
+    "timeMonth": 371,
+    "timeYear": 429,
+    "dailyMinutesDown": {
+      "2026-12-19": 0
+    }
   },
   {
     "name": "BoomGate",
@@ -66,7 +68,7 @@
     "uptimeYear": "100.00%",
     "time": 378,
     "timeDay": 282,
-    "timeWeek": 373,
+    "timeWeek": 367,
     "timeMonth": 359,
     "timeYear": 378,
     "dailyMinutesDown": {}
@@ -84,7 +86,7 @@
     "uptimeYear": "100.00%",
     "time": 527,
     "timeDay": 331,
-    "timeWeek": 471,
+    "timeWeek": 485,
     "timeMonth": 524,
     "timeYear": 527,
     "dailyMinutesDown": {}
@@ -102,7 +104,7 @@
     "uptimeYear": "100.00%",
     "time": 995,
     "timeDay": 757,
-    "timeWeek": 908,
+    "timeWeek": 916,
     "timeMonth": 958,
     "timeYear": 995,
     "dailyMinutesDown": {}
